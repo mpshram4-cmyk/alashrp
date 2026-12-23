@@ -1,0 +1,34 @@
+[
+    {
+        "logo": "almaty",
+        "id": "1",
+        "status": "",
+        "online": "0",
+        "maxonline": "1000",
+        "color": "168BFF",
+        "x2": "false",
+        "key": "",
+        "name": "ALASH RP | Almaty",
+        "firstname": "ALASH RP",
+        "secondname": "",
+        "url": "188.127.241.74:3509",
+        "ip": "188.127.241.74",
+        "port": "3509"
+    },
+    {
+        "logo": "test",
+        "id": "2",
+        "status": "",
+        "online": "0",
+        "maxonline": "100",
+        "color": "9B8CFF",
+        "x2": "false",
+        "key": "",
+        "name": "ALASH RP | Test",
+        "firstname": "ALASH RP",
+        "secondname": "",
+        "url": "",
+        "ip": "",
+        "port": ""
+    }
+]
